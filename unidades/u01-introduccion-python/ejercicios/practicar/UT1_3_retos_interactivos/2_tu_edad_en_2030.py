@@ -3,3 +3,7 @@
 # Completa el programa siguiendo el enunciado correspondiente.
 
 # TODO: escribe tu solución aquí
+print("Cual es tu edad")
+edad = int(input())  
+edad_final = (edad + 4)
+print("tu edad en 2030 será", edad_final)
