@@ -7,3 +7,5 @@ edad = 20
 anyos_restantes = 2030 - 2026
 edad_final = edad + anyos_restantes
 print("Tu edad en 2030 será", edad_final)
+
+# t

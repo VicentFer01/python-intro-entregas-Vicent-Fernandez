@@ -10,3 +10,5 @@ total = (patata + pera + salmon)
 media = (total / 3)
 print("El total es", total)
 print("La media es", media)
+
+# t

@@ -10,3 +10,5 @@ triple = (num1 * 3)
 
 print("El doble es" , doble)
 print("El triple es" , triple)
+
+# t

@@ -12,3 +12,5 @@ print(nombre)
 print(edad)
 print(curso)
 print(nota_media)
+
+# t

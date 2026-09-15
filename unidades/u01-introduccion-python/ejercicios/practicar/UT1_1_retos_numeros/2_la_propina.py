@@ -6,3 +6,4 @@
 cena = 100
 propina = cena * 0.10
 print("La propina es de", propina)
+# t
