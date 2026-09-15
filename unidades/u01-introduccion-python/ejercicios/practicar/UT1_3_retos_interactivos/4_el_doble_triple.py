@@ -6,7 +6,7 @@
 print("Escribe un numero")
 num1 = int(input())
 doble = (num1 * num1)
-triple = (num1 * num1 * num1)
+triple = (num1 * 3)
 
 print("El doble es" , doble)
 print("El triple es" , triple)
