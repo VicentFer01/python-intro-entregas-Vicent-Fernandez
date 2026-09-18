@@ -1,11 +1,8 @@
-# 2_tu_edad_en_2030.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
 
-# TODO: escribe tu solución aquí
+# Tu edad en 2030: Pide la edad actual al usuario. Calcula cuántos años tendrá en 2030 y muéstralo.
+
 print("Cual es tu edad")
 edad = int(input())  
 edad_final = (edad + 4)
 print("tu edad en 2030 será", edad_final)
 
-# t

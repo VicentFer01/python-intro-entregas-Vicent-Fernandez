@@ -1,8 +1,6 @@
-# 3 _la_calculadora_sencilla.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
 
-# TODO: escribe tu solución aquí
+# La calculadora sencilla: Pide al usuario dos números. Muestra la suma, la resta, la multiplicación y la división.
+
 print("Escribe el primer numero")
 num1 = int(input())
 print("Escribe el segundo numero")
@@ -18,4 +16,3 @@ print("La resta es " , resta)
 print("La multiplicacion es" , multi)
 print("La división es" , division)
 
-# t
