@@ -1,5 +1,6 @@
-# ejercicio1.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Escribir un programa que pregunte al usuario su nombre, y luego lo salude.
 
-# TODO: escribe tu solución aquí
+print("Introduce tu nombre")
+nombre = str(input())
+
+print("Hola ", nombre)

@@ -1,5 +1,8 @@
-# ejercicio3.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Dados los catetos de un triángulo rectángulo, calcular su hipotenusa.
 
-# TODO: escribe tu solución aquí
+print("Introduce el cateto 1")
+cateto1 = float(input())
+print("Introduce el cateto 2")
+cateto2 = float(input())
+
+hipotenusa = 
