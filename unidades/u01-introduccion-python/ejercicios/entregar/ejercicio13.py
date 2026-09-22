@@ -1,5 +1,5 @@
-# ejercicio13.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Realizar un algoritmo que lea un número y que muestre su raíz cuadrada y su raíz cúbica. Utiliza potencias para ello.
 
-# TODO: escribe tu solución aquí
+num1 = float(input("Introduce el numero"))
+
+raiz_quadrada
