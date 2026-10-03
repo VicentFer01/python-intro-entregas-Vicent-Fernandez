@@ -2,19 +2,21 @@
 
 ## Ejercicios realizados
 
-Indica qué ejercicios has completado.
+Todos los ejercicios
 
 ## Dificultades encontradas
 
-Explica qué te ha costado más.
+Las cosas más matematicas de pensar
 
 ## Pruebas realizadas
 
 Indica con qué datos has probado tus programas.
 
+datos inventados (?) no entiendo esta parte
+
 ## Uso de IA
 
-Indica si has usado IA, para qué y qué cambios has hecho después.
+En el ejercicio de invertir los numeros no se me había ocurrido la operación para realizarlo
 
 ## Qué sé explicar mejor
 
