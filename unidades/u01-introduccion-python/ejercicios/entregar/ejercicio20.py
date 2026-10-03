@@ -6,3 +6,9 @@ moneda50c = float(input("Introduce la cantidad de monedas de 50c: "))
 moneda20c = float(input("Introduce la cantidad de monedas de 20c: "))
 moneda10c = float(input("Introduce la cantidad de monedas de 10c: "))
 
+totalcent = (moneda2e * 200 + moneda1e * 100 + moneda50c * 50 + moneda20c * 20 + moneda10c * 10)
+
+euros_total = totalcent // 100
+cents_restantes = totalcent % 100       
+
+print("Tienes", euros_total, "euros y", cents_restantes, "céntimos.")                      
