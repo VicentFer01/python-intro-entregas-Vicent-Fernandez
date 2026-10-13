@@ -1,5 +1,8 @@
-# ejercicio15.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Pide al usuario que escriba un mensaje corto. Después, genera una nueva cadena que incluya:
+#Un salto de línea al inicio.
+#Una tabulación antes del mensaje.
+#Comillas dobles alrededor del mensaje.
 
-# TODO: escribe tu solución aquí
+mensaje = input("Introduce un mensaje corto:")
+
+cadena = print(f" \n \t \"{mensaje}\" ")

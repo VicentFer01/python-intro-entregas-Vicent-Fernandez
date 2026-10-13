@@ -1,5 +1,6 @@
-# ejercicio8.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Solicita al usuario que introduzca una frase. Usa la función len() para mostrar cuántos caracteres tiene en total.
 
-# TODO: escribe tu solución aquí
+frase = input("Introduce una frase: ")
+
+leng = print(len(frase))
+print(f"La frase tiene esta cantidad de caracteres {leng}")

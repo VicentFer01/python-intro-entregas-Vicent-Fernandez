@@ -1,5 +1,6 @@
-# ejercicio3.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Pide al usuario que escriba una palabra y un número. Imprime la palabra repetida el número de veces indicado.
 
-# TODO: escribe tu solución aquí
+palabra = input("Introduce una palabra: ")
+numero = int(input("Introduce el numero de repeticiones: "))
+
+cadena = print(palabra * numero)
