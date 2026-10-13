@@ -2,20 +2,21 @@
 
 ## Ejercicios realizados
 
-Indica qué ejercicios has completado.
+Todos los ejercicios 
 
 ## Dificultades encontradas
 
-Explica qué te ha costado más.
+No habia nada dificil, solo que hay cosas que no he encontrado en la teoria de la unidad
 
 ## Pruebas realizadas
 
-Indica con qué datos has probado tus programas.
+Datos inventados
+
 
 ## Uso de IA
 
-Indica si has usado IA, para qué y qué cambios has hecho después.
+la funcion replace no sabia como aplicarla varias veces a una cadena
 
 ## Qué sé explicar mejor
 
-Explica qué parte de tu código entiendes mejor.
+Todo
