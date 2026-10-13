@@ -1,5 +1,4 @@
-# ejercicio18.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Pide al usuario que ingrese un número. Verifica si todos los caracteres de esa cadena son numéricos utilizando el método correspondiente. Muestra el resultado como True o False.
 
-# TODO: escribe tu solución aquí
+numero = input("Introduce un número: ")
+print("¿Todos los caracteres son numéricos?", numero.isdigit())
