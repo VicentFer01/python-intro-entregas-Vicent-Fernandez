@@ -11,10 +11,6 @@ pos4 = ruta.find("\\", pos3 +1) ## 23
 pos4 = ruta.find("\\", pos4 +1) ## 23
 
 
-
-
-
-
 subcadenaDisco = ruta[ : pos1 -1] ## C
 subcadenaUsers = ruta[pos1 +1 : pos2] ## Users
 subcadenaAlumno = ruta[pos2 +1 : pos3] ## alumno
