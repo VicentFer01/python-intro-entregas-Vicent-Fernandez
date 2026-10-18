@@ -2,20 +2,17 @@
 
 ## Ejercicios realizados
 
-Indica qué ejercicios has completado.
-
+Todos los ejercicios completado 
 ## Dificultades encontradas
 
-Explica qué te ha costado más.
-
+No he tenido problemas, solo he tenido que buscar la sintaxis de los metodos de las librerias
 ## Pruebas realizadas
 
-Indica con qué datos has probado tus programas.
+Pruebas realizadas para todos los programas
 
 ## Uso de IA
 
-Indica si has usado IA, para qué y qué cambios has hecho después.
-
+En el ejercicio 7 he tenido que buscar como usar la libreria random para la contraseña
 ## Qué sé explicar mejor
 
-Explica qué parte de tu código entiendes mejor.
+Todo
