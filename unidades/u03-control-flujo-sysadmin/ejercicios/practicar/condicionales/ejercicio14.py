@@ -1,5 +1,26 @@
-# ejercicio14.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#La asociación de vinicultores tiene como política fijar un precio inicial al kilo de uva, la cual se clasifica en tipos A y B, y además en tamaños 1 y 2. Cuando se realiza la venta del producto, ésta es de un solo tipo y tamaño, se requiere determinar cuánto recibirá un productor por la uva que entrega en un embarque, considerando lo siguiente: si es de tipo A, se le cargan 20 céntimos al precio inicial cuando es de tamaño 1; y 30 céntimos si es de tamaño 2. Si es de tipo B, se rebajan 30 céntimos cuando es de tamaño 1, y 50 céntimos cuando es de tamaño 2. Realiza un programa para determinar la ganancia obtenida.
 
-# TODO: escribe tu solución aquí
+kilos = int(input("Kilos: "))
+tipo = input("Tipo: ")
+tamanyo = input("Tamaño: ")
+precio_base = float(input("Precio base /kg"))
+ganancia_total=0
+
+
+
+if tipo == "A":
+    precio_final = precio_base + .20
+
+if tipo == "B":
+    precio_final = precio_base - .30
+
+
+if tamanyo == 1:
+    precio_final = precio_base + .30
+
+if tamanyo == 2:
+    precio_final = precio_base - .50
+
+
+ganancia_total = kilos * precio_final
+print(ganancia_total)
