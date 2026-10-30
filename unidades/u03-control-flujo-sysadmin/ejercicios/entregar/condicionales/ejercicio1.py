@@ -6,13 +6,18 @@
 import sys
 import shutil
 
+if len(sys.argv) < 2:
+    print("Falta el argumento del umbral")
+    sys.exit(1)
+
+umbral = int(sys.argv[1])
+
 total, usado, libre = shutil.disk_usage("/")
 
-if len(sys.argv) >= 2:
-    argumento = int(sys.argv[1]) 
+porcentaje = (usado / total) * 100
+
+if porcentaje >= umbral:
+    print("ALERTA")
 else:
-    print("No has pasado parametro")
-
-
-   
+    print("OK")
 
