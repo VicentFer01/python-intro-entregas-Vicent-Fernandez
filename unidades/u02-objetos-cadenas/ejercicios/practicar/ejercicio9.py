@@ -1,5 +1,5 @@
-# ejercicio9.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Pide al usuario que escriba una palabra. Comprueba si la letra 'a' está presente en la palabra y muestra el resultado (True o False).
 
-# TODO: escribe tu solución aquí
+palabra = input("Introduce la palabra:")
+
+comprobar = print("a" in palabra)

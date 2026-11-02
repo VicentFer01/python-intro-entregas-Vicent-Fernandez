@@ -1,5 +1,5 @@
-# ejercicio19.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Solicita al usuario que escriba una oración y una palabra. Muestra si la palabra proporcionada está o no dentro de la oración utilizando el operador in. Muestra el resultado como True o False.
 
-# TODO: escribe tu solución aquí
+oracion = input("Introduce una oración: ")
+palabra = input("Introduce una palabra: ")
+print("¿La palabra está en la oración?", palabra in oracion)

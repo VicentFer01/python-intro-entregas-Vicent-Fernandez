@@ -1,5 +1,8 @@
-# ejercicio6.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Calcular la media de tres números pedidos por teclado.
 
-# TODO: escribe tu solución aquí
+num1 = int(input("Escribe el numero 1 \n"))
+num2 = int(input("Escribe el numero 2 \n"))
+num3 = int(input("Escribe el numero 3 \n"))
+
+media = int((num1 + num2 + num3) / 3)
+print(f"La media es {media}")
