@@ -1,11 +1,10 @@
-# 4_el_doble_triple.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
 
-# TODO: escribe tu solución aquí
+# El doble y el triple: Pide un número. Muestra su doble y su triple en frases diferentes.
+
+
 print("Escribe un numero")
 num1 = int(input())
-doble = (num1 * num1)
+doble = (num1 * 2)
 triple = (num1 * 3)
 
 print("El doble es" , doble)

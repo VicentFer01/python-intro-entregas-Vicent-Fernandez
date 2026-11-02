@@ -1,8 +1,5 @@
-# 4_ficha_de_alumno.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+# Ficha de alumno: Crea variables para nombre, edad, curso y nota media. Muestra una ficha con esa información.
 
-# TODO: escribe tu solución aquí
 nombre = "Vicent"
 edad = 20
 curso = "2ASIX"
@@ -12,3 +9,5 @@ print(nombre)
 print(edad)
 print(curso)
 print(nota_media)
+
+# t
