@@ -22,7 +22,7 @@ while True:
     
 
     if counter == total_nums:
-        print(f"Positivos: {Pos}")
+        print(f"Positivos: {positivos}")
         print(f"Negativos: {negativos}")
         print(f"Negativos: {negativos}")
 
