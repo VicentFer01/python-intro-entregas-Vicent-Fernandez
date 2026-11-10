@@ -1,5 +1,10 @@
-# ejer6_while.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Realizar un programa que muestre la tabla de multiplicar de un número introducido por teclado.
 
-# TODO: escribe tu solución aquí
+
+num = int(input("Numero: "))
+contador = 1
+
+while contador <= 10:
+    resultado = num * contador
+    print(f"{num} * {contador} = {resultado}")
+    contador += 1

@@ -1,5 +1,19 @@
-# ejer3_while.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Programa que pida caracteres e imprima VOCAL si son vocales y NO VOCAL en caso contrario, el programa termina cuando se introduce un espacio. Cuando pidas el carácter, asegúrate de que el usuario solo introduce un carácter (y no varios) con un bucle.
 
-# TODO: escribe tu solución aquí
+while True:
+
+    caracter = (input("Caracter: "))
+
+    
+
+    if len(caracter) != 1:
+        continue
+
+
+    if caracter in ("aeiouAEIOU"):
+        print ("vocal")
+    else:
+        print ("no vocal")
+
+
+    

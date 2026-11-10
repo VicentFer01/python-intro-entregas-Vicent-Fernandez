@@ -1,5 +1,17 @@
-# ejer4_while_true.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+while True:
 
-# TODO: escribe tu solución aquí
+    caracter = (input("Caracter: "))
+
+    
+
+    if len(caracter) != 1:
+        continue
+
+
+    if caracter in ("aeiouAEIOU"):
+        print ("vocal")
+    else:
+        print ("no vocal")
+
+
+    
