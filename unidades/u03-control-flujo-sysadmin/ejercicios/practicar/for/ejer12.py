@@ -6,7 +6,8 @@ for i in range(1 , 13):
     ahorrado = int(input(f"Cuanto has ahorrado en el mes numero {i}?: "))
 
     ahorrado_total = ahorrado_total + ahorrado
-    
+    print(f"Ahorrado total {ahorrado_total}")
+
 
 
 print(f"En total has ahorrado {ahorrado_total} ")
