@@ -3,5 +3,5 @@
 for i in range(1, 5 + 1):
     print(f"Tabla de {i}")
     for j in range(1 ,10 + 1):
-        resultado = i * j
+        resultado = i * j   
         print(resultado)
