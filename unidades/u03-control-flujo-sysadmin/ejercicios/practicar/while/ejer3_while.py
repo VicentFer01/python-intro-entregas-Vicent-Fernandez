@@ -1,19 +1,26 @@
-#Programa que pida caracteres e imprima VOCAL si son vocales y NO VOCAL en caso contrario, el programa termina cuando se introduce un espacio. Cuando pidas el carácter, asegúrate de que el usuario solo introduce un carácter (y no varios) con un bucle.
+#Realizar un programa que pida números (se pedirá por teclado la cantidad de números a introducir). El programa debe informar de cuantos números introducidos son mayores que 0, menores que 0 e iguales a 0.
 
-while True:
 
-    caracter = (input("Caracter: "))
 
+cantidad = int(input("¿Cuántos números deseas introducir?: "))
+
+mayores = 0
+menores = 0
+iguales = 0
     
-
-    if len(caracter) != 1:
-        continue
-
-
-    if caracter in ("aeiouAEIOU"):
-        print ("vocal")
+i = 0
+while i < cantidad:
+    numero = int(input(f"Introduce el número {i + 1}: "))
+    
+    if numero > 0:
+        mayores += 1
+    elif numero < 0:
+        menores += 1
     else:
-        print ("no vocal")
+        iguales += 1
+        
 
-
-    
+print("\n--- Resultados ---")
+print(f"Números mayores que 0: {mayores}")
+print(f"Números menores que 0: {menores}")
+print(f"Números iguales a 0: {iguales}")
