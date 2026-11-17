@@ -7,9 +7,10 @@ total_horas_semana = 0
 
 for i in range(1 ,total_empleados +1):
     sueldo_hora = float(input(f"Cual es tu sueldo hora trabajador nº {i}: "))
+    dias_trabajados = int(input("Cuantos dias has trabajado esta semana?: "))
 
 
-    for j in range(1 , 7):
+    for j in range(1 , dias_trabajados +1 ):
         horas_trabajadas_hoy = int(input(f"Cuantas horas has trabajado el dia de la semana {j} trabajador nº {i} "))
         total_horas_semana = total_horas_semana + horas_trabajadas_hoy
         sueldo_semana = total_horas_semana * sueldo_hora
