@@ -2,20 +2,21 @@
 
 ## Ejercicios realizados
 
-Indica qué ejercicios has completado.
+u03 ejereccios entregar condicionales 
 
 ## Dificultades encontradas
 
-Explica qué te ha costado más.
+nada en concreto
+
 
 ## Pruebas realizadas
 
-Indica con qué datos has probado tus programas.
+
 
 ## Uso de IA
 
-Indica si has usado IA, para qué y qué cambios has hecho después.
+para debuggear solo
 
 ## Qué sé explicar mejor
 
-Explica qué parte de tu código entiendes mejor.
+todo
