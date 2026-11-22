@@ -2,20 +2,20 @@
 
 ## Ejercicios realizados
 
-Indica qué ejercicios has completado.
+Unidad 3 condicionales practicar
 
 ## Dificultades encontradas
 
-Explica qué te ha costado más.
+Lo relacionado a como sacar algo matematicamente
 
 ## Pruebas realizadas
 
-Indica con qué datos has probado tus programas.
+Ejecutandolos 
 
 ## Uso de IA
 
-Indica si has usado IA, para qué y qué cambios has hecho después.
+En el ejercicio 10
 
 ## Qué sé explicar mejor
 
-Explica qué parte de tu código entiendes mejor.
+Todo

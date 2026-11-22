@@ -1,5 +1,6 @@
 # ejer18.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+# Archivo base para resolver el ejercici
 
-# TODO: escribe tu solución aquí
+
+import time 
+    

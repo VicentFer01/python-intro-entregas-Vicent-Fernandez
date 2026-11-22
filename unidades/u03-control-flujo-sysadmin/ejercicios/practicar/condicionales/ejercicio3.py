@@ -1,5 +1,8 @@
-# ejercicio3.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Escribe un programa que lea un número e indique si es par o impar.
 
-# TODO: escribe tu solución aquí
+num = int(input("Introduce numero: "))
+
+if num % 2 == 0:
+    print("El numero es par")
+elif num % 2 != 0:
+    print("El numero no es par")

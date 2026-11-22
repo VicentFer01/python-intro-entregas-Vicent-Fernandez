@@ -1,5 +1,9 @@
-# ejer6_for.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+##Realizar un programa que muestre la tabla de multiplicar de un número introducido por teclado.
 
-# TODO: escribe tu solución aquí
+num = int(input("Numero: "))
+
+
+for i in range(1 , 11):
+    resultado = num * i
+    print(f"{num} * {i} = {resultado}")
+
