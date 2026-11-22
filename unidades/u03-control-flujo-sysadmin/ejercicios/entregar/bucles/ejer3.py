@@ -6,12 +6,11 @@
 
 counter = -1
 while True:
-    counter = counter + 1
 
     hostname = input("hostname: ")
-
+    counter = counter + 1
 
 
     if hostname == "FIN":
-        print(counter)
+        print(f"Has tardado estos intentos {counter}")
         break
