@@ -1,5 +1,14 @@
-# ejer1.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Recorre el directorio actual y cuenta cuántos archivos terminan en .log.
+#Muestra el total encontrado.
+#Librerías: from pathlib import Path
 
-# TODO: escribe tu solución aquí
+import os
+contador = 0
+
+lista = os.listdir(".")
+
+for file in lista:
+    if file.endswith(".log"):
+        contador += 1
+        print(f"Total .log -> {contador} ")
+        print(file)

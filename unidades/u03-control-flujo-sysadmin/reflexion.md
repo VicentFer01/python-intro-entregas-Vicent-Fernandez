@@ -2,19 +2,18 @@
 
 ## Ejercicios realizados
 
-Indica qué ejercicios has completado.
+u03 entregar bucles
 
 ## Dificultades encontradas
 
-Explica qué te ha costado más.
+es bastante complicado acordarse de todos los metodos 
 
 ## Pruebas realizadas
 
-Indica con qué datos has probado tus programas.
 
 ## Uso de IA
 
-Indica si has usado IA, para qué y qué cambios has hecho después.
+bastante 
 
 ## Qué sé explicar mejor
 
