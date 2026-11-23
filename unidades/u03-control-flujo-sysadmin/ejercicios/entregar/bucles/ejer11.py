@@ -1,5 +1,3 @@
-# ejer11.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Pide una IP base, por ejemplo '192.168.1.' (debes incluir el punto final), y dos números: inicio y fin del último octeto.
 
-# TODO: escribe tu solución aquí
+#Muestra por pantalla las IPs con último octeto par entre ese rango (incluidos).
