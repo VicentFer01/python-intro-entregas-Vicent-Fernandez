@@ -2,10 +2,23 @@
 
 import random
 
-lista_numeros = [0 * 10]
+lista_numeros = ['0'] * 10
 
 
 for i in range(len(lista_numeros)):
     lista_numeros[i] = random.randint(1 , 10)
-    print(lista_numeros)
 
+
+print(lista_numeros)
+
+
+print("Cuadrado")
+for numero in lista_numeros:
+    resultado = numero ** 2
+    print(resultado)
+
+
+print("Cubo")
+for numero in lista_numeros:
+    resultado = numero ** 3
+    print(resultado)
