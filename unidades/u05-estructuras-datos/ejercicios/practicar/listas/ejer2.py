@@ -1,5 +1,9 @@
-# ejer2.py
-# Archivo base para resolver el ejercicio.
-# Completa el programa siguiendo el enunciado correspondiente.
+#Crea una lista de 5 elementos donde cada elemento sea una cadena que se pide por el teclado. Copia los elementos de la lista en otra lista, pero en orden inverso, y muestra los elementos invertidos por la pantalla.
 
-# TODO: escribe tu solución aquí
+l = []
+
+for i in range(5):
+    indice_valor = input(f"Introduce el valor del indice {i}: ")
+    l.append(indice_valor)
+
+print(l)
